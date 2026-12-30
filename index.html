@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<script>
+try {
+ const theme=localStorage.getItem('yejian.theme');
+ if(theme==='light'||theme==='dark')document.querySelector('meta[name="color-scheme"]').content=theme;
+}catch{}
+</script>
+<title>页间词记</title>
+<link rel="stylesheet" href="study.css">
+<meta name="theme-color" content="#151523">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="页间词记">
+<link rel="apple-touch-icon" href="app-180.png">
+<link rel="icon" href="app-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<script defer src="pwa.js"></script>
+</head>
+<body>
+<main id="shell">
+ <header class="sidebar" hidden>
+  <a class="skip-link" href="#app">跳至学习内容</a>
+  <button class="brand" type="button" aria-label="返回欢迎页"><i aria-hidden="true" class="book-mark"></i>页间词记</button>
+  <nav id="nav" aria-label="主导航"></nav>
+  <div class="sidebar-footer">
+   <button id="theme-toggle" type="button" role="switch" aria-label="深色模式" aria-checked="false">
+    <span class="theme-sun" aria-hidden="true"></span><span class="theme-moon" aria-hidden="true"></span>
+   </button>
+   <button id="account-button" type="button" aria-haspopup="dialog" hidden>账号</button>
+   <small id="sync" role="status"></small>
+  </div>
+ </header>
+ <section id="app" tabindex="-1">
+  <h1>页间词记</h1><a class="control primary" href="./">开始基础练习</a>
+ </section>
+</main>
+<script id="seed" type="application/json">[{"word": "address", "meaning": "着手处理，应对", "sentence": "The new policy aims to address the housing shortage.", "similar": [["dress", "穿衣"], ["addressee", "收件人"], ["undress", "脱衣"]], "translation": "这项新政策旨在应对住房短缺。", "synonyms": "tackle；deal with", "collocations": "address a shortage", "pos": "v.", "senses": [["n.", "住址， 演说， 举止"], ["vt.", "发表(演说或讲话)， 对付， 写地址"]], "root": "", "note": "", "commonSenses": [["vt.", "着手处理或应对问题"], ["vt.", "向某人或听众讲话、致信"], ["vt.", "用某种姓名或称谓称呼某人"], ["vt.", "在信封或包裹上写收件地址"], ["n.", "住址、通信地址或电子邮件地址"], ["n.", "面向听众的正式演说"]]}, {"word": "resist", "meaning": "抵抗", "sentence": "These plants can resist drought.", "similar": [["reside", "居住"], ["resign", "辞职"], ["desist", "停止做某事"]], "translation": "这些植物能够抵御干旱。", "synonyms": "withstand", "collocations": "resist drought", "pos": "v.", "senses": [["v.", "抵抗， 耐得住， 抵制"], ["n.", "防染材料"]], "root": "", "note": "", "commonSenses": [["vt.", "抵抗、抵御攻击或外力"], ["vt.", "抗拒压力、反对改变或阻止行动"], ["vt.", "抑制冲动，忍住不做某事"], ["vt.", "耐受高温、腐蚀等作用"]]}, {"word": "adapt", "meaning": "适应", "sentence": "Plants adapt to changes in their environment.", "similar": [["adopt", "采纳"], ["adept", "熟练的"], ["admit", "承认"]], "translation": "植物会适应环境的变化。", "synonyms": "adjust", "collocations": "adapt to changes", "pos": "v.", "senses": [["vt.", "使适应， 改编"], ["vi.", "适应"]], "root": "", "note": "", "commonSenses": [["vi.", "适应新环境或变化"], ["vt.", "调整某物，使它适合新的条件或用途"], ["vt.", "把小说、戏剧等改编成另一种形式"]]}, {"word": "retain", "meaning": "保持，保留", "sentence": "The new material can retain heat.", "translation": "这种新材料能够保温。", "synonyms": "keep", "collocations": "retain heat", "pos": "v.", "senses": [["vt.", "保持， 保有， 留住"]], "root": "", "note": "", "commonSenses": [["vt.", "保留、继续拥有权利、职位或控制权"], ["vt.", "保持某种性质，或保住热量、水分"], ["vt.", "留住员工或顾客"], ["vt.", "记住并保有所学信息"], ["vt.", "预聘律师或顾问为自己服务"]]}, {"word": "assess", "meaning": "评估", "sentence": "We assess the results after each trial.", "translation": "我们在每次试验后评估结果。", "synonyms": "evaluate", "collocations": "assess the results", "pos": "v.", "senses": [["vt.", "估定， 对...征税， 评定"]], "root": "", "note": "", "commonSenses": [["vt.", "评估能力、质量、影响或风险"], ["vt.", "估算价值、数额或损失"], ["vt.", "核定应缴的税额或费用"]]}, {"word": "adopt", "meaning": "采用", "sentence": "Many cities adopt similar policies.", "translation": "许多城市采用类似的政策。", "synonyms": "embrace", "collocations": "adopt a policy", "pos": "v.", "senses": [["vt.", "采用， 正式通过， 收养"]], "root": "", "note": "", "commonSenses": [["vt.", "采用某种方法、做法或态度"], ["vt.", "正式采纳提案或通过政策"], ["vt.", "依法收养孩子"], ["vt.", "领养动物，或选用新的姓名"]]}, {"word": "detect", "meaning": "发现，检测", "sentence": "The sensor can detect small changes.", "translation": "这个传感器能检测到细微变化。", "synonyms": "identify", "collocations": "detect changes", "pos": "v.", "senses": [["vt.", "发现， 察觉， 探测"]], "root": "", "note": "", "commonSenses": [["vt.", "察觉不明显的迹象或变化"], ["vt.", "通过检查发现问题或异常"], ["vt.", "借助仪器检测某物是否存在或确定其位置"]]}, {"word": "derive", "meaning": "获得", "sentence": "Plants derive energy from sunlight.", "translation": "植物从阳光中获取能量。", "synonyms": "obtain", "collocations": "derive energy from", "pos": "v.", "senses": [["vt.", "得自"], ["vi.", "起源"]], "root": "", "note": "", "commonSenses": [["vt.", "从某处取得资源、收益或满足感"], ["vi.", "来源于、起源于某物"], ["vt.", "根据已知条件推导结论或公式"]]}, {"word": "expand", "meaning": "扩大", "sentence": "The team hopes to expand the study.", "translation": "团队希望扩大研究范围。", "synonyms": "enlarge", "collocations": "expand the study", "pos": "v.", "senses": [["vt.", "使膨胀， 详述， 扩张"], ["vi.", "张开， 发展"], ["vt.", "展开"], ["vi.", "展开"]], "root": "", "note": "", "commonSenses": [["vt./vi.", "扩大规模、范围或业务"], ["vt./vi.", "使物体膨胀、扩张，或自行膨胀"], ["vi.", "进一步阐述某个观点或补充细节"], ["vt.", "将缩写展开为完整形式"]]}, {"word": "persist", "meaning": "持续", "sentence": "Such changes can persist for years.", "translation": "这类变化可以持续数年。", "synonyms": "continue", "collocations": "persist for years", "pos": "v.", "senses": [["vi.", "坚持， 固执， 持续"]], "root": "", "note": "", "commonSenses": [["vi.", "现象、症状或问题持续存在"], ["vi.", "遇到阻力仍继续做某事，或坚持某种看法"]]}]</script>
+<meta name="local-study" content="yes">
+<script src="effects.js" defer></script>
+<script src="ocr.js" defer></script>
+<script src="exam-pdf.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
